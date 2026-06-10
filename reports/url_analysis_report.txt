@@ -1,0 +1,9 @@
+
+===== URL ANALYSIS REPORT =====
+
+Malicious : 10
+Suspicious: 1
+Harmless  : 51
+Undetected: 30
+
+Risk Level: HIGH
